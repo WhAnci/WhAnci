@@ -11,6 +11,11 @@
 | [Linky](https://github.com/WhAnci/Linky) | 단축키로 현재 페이지의 링크를 복사하고, 최근 링크를 팝업에서 관리하는 브라우저 확장 프로그램입니다. | [Firefox에서 설치](https://addons.mozilla.org/en-US/firefox/addon/linky-a-quick-link-clipper/) |
 | [sql-generator](https://github.com/WhAnci/sql-generator) | MySQL·PostgreSQL용 CREATE TABLE 문을 화면에서 구성하는 도구입니다. | [사용해 보기](https://whanci.github.io/sql-generator/) |
 
+[Churious](https://github.com/Churious) 계정에서도 프로젝트를 만듭니다.
+
+- [PokeNow](https://github.com/Churious/pokenow) — 지금 가장 붐비는 포켓몬 GO 레이드 명소를 알려주는 웹사이트 · [pokenow.cc](https://pokenow.cc)
+- [OpenVantage](https://github.com/Churious/OpenVantage) — Lenovo 노트북용 Windows 11 트레이·위젯 도구와 크로스 플랫폼 CLI
+
 ## Learning
 
 - **Infrastructure** — AWS, Docker, Kubernetes
